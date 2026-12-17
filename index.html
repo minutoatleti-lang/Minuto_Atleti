@@ -1,0 +1,361 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atlético al Día | Griezmann</title>
+<meta name="description" content="Descubre cómo acceder a una película sobre Antoine Griezmann y recibe la actualidad del Atlético de Madrid.">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #07152f;
+  color: white;
+}
+
+header {
+  padding: 24px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid #e52435;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.logo span {
+  color: #ef233c;
+}
+
+header p {
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.hero {
+  min-height: 690px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 65px 8%;
+  background:
+    radial-gradient(ellipse at 15% 50%, #243d69 0%, transparent 50%),
+    linear-gradient(120deg, #10274d, #07152f 70%);
+}
+
+.container {
+  width: 100%;
+  max-width: 1150px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.tag {
+  display: inline-block;
+  background: #e52435;
+  padding: 9px 16px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: clamp(40px, 5vw, 65px);
+  line-height: 1.05;
+  margin-bottom: 25px;
+  font-weight: 900;
+}
+
+h1 span {
+  color: #ef233c;
+}
+
+.description {
+  font-size: 19px;
+  line-height: 1.7;
+  color: #d5deed;
+  margin-bottom: 30px;
+}
+
+.benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.benefit {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  font-size: 15px;
+}
+
+.check {
+  color: #ff4052;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.form-card {
+  background: #ffffff;
+  color: #10203d;
+  border-radius: 22px;
+  padding: 38px 30px;
+  box-shadow: 0 20px 70px #0007;
+}
+
+.form-card h2 {
+  font-size: 27px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.form-card > p {
+  text-align: center;
+  color: #596579;
+  line-height: 1.5;
+  margin-bottom: 25px;
+  font-size: 15px;
+}
+
+input[type="email"] {
+  width: 100%;
+  padding: 17px;
+  border: 1px solid #ccd3df;
+  border-radius: 10px;
+  font-size: 16px;
+  margin-bottom: 17px;
+  outline-color: #e52435;
+}
+
+.consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 15px 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #526078;
+}
+
+.consent input {
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.consent a {
+  color: #b51d30;
+}
+
+button {
+  width: 100%;
+  background: #e52435;
+  color: white;
+  padding: 18px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #b91c2d;
+  transform: translateY(-2px);
+}
+
+.secure {
+  font-size: 12px;
+  text-align: center;
+  color: #758096;
+  margin-top: 17px;
+  line-height: 1.5;
+}
+
+footer {
+  padding: 30px 8%;
+  text-align: center;
+  color: #aab8d0;
+  border-top: 1px solid #334463;
+  font-size: 13px;
+  line-height: 2;
+}
+
+footer a {
+  color: white;
+  margin: 0 8px;
+}
+
+@media(max-width: 800px) {
+  header {
+    padding: 20px;
+  }
+
+  header p {
+    display: none;
+  }
+
+  .hero {
+    padding: 55px 20px;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  h1 {
+    font-size: 43px;
+  }
+
+  .form-card {
+    padding: 30px 22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    ATLÉTICO <span>AL DÍA</span>
+  </div>
+  <p>Noticias · Análisis · Pasión rojiblanca</p>
+</header>
+
+<main class="hero">
+  <div class="container">
+
+    <section>
+      <div class="tag">PARA LOS VERDADEROS ROJIBLANCOS</div>
+
+      <h1>
+        Descubre la historia de
+        <span>Griezmann</span>
+      </h1>
+
+      <p class="description">
+        Déjanos tu correo y recibe información sobre cómo
+        acceder a una película dedicada a Antoine Griezmann.
+        Además, podrás recibir cada tres días la actualidad
+        del Atlético de Madrid.
+      </p>
+
+      <div class="benefits">
+        <div class="benefit">
+          <span class="check">✓</span>
+          Información sobre la película de Griezmann.
+        </div>
+
+        <div class="benefit">
+          <span class="check">✓</span>
+          Noticias y actualidad rojiblanca.
+        </div>
+
+        <div class="benefit">
+          <span class="check">✓</span>
+          Análisis, curiosidades y novedades.
+        </div>
+
+        <div class="benefit">
+          <span class="check">✓</span>
+          Newsletter gratuita cada tres días.
+        </div>
+      </div>
+    </section>
+
+    <section class="form-card">
+      <h2>¡Únete a Atlético al Día!</h2>
+
+      <p>
+        Introduce tu correo electrónico para recibir
+        información sobre la película.
+      </p>
+
+      <!--
+      IMPORTANTE:
+      Sustituye este formulario por el formulario HTML
+      que te proporcionará Brevo al configurarlo.
+      Así se guardarán los correos correctamente.
+      -->
+
+      <form action="URL_DEL_FORMULARIO_BREVO"
+            method="POST">
+
+        <input
+          type="email"
+          name="EMAIL"
+          placeholder="Tu correo electrónico"
+          autocomplete="email"
+          required
+        >
+
+        <label class="consent">
+          <input type="checkbox" name="movie_info" required>
+          <span>
+            Acepto que utilicen mi correo para enviarme
+            la información solicitada sobre la película.
+            He leído la
+            <a href="PRIVACIDAD_URL">política de privacidad</a>.
+          </span>
+        </label>
+
+        <label class="consent">
+          <input type="checkbox" name="newsletter">
+          <span>
+            También quiero recibir la newsletter Atlético
+            al Día, con noticias y contenido del Atlético
+            de Madrid cada tres días.
+            Puedo darme de baja cuando quiera.
+          </span>
+        </label>
+
+        <button type="submit">
+          QUIERO RECIBIR LA INFORMACIÓN
+        </button>
+
+      </form>
+
+      <div class="secure">
+        🔒 Tus datos estarán protegidos.
+        No compartiremos tu correo con otros suscriptores.
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <p>
+    <a href="PRIVACIDAD_URL">Política de privacidad</a> |
+    <a href="AVISO_LEGAL_URL">Aviso legal</a> |
+    <a href="CONTACTO_URL">Contacto</a>
+  </p>
+
+  <p>
+    Atlético al Día es una publicación independiente
+    y no está afiliada oficialmente al Atlético de Madrid.
+  </p>
+
+  <p>© 2026 Atlético al Día</p>
+</footer>
+
+</body>
+</html>
